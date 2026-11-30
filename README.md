@@ -1,8 +1,8 @@
 # Mohan N
 
-Operations leader who builds the AI tools his teams run on. Vice President at Orange Health Labs, a diagnostics company in India, where I lead customer support, voice of customer, central projects and training. Before that: SVP and Business Head at Practo, Amazon Health founding team, co-founder of Temperstack, BCG.
+Operations leader who builds AI tools alongside the teams that run on them. Vice President at Orange Health Labs, a diagnostics company in India, where I lead lab and collection-centre build-out, quality and voice of customer, customer support, and training. Before that: SVP and Business Head at Practo, Amazon Health founding team, co-founder of Temperstack, BCG.
 
-I am not a software engineer by training. I learned to build with Claude Code, and the tools here came out of real operations work.
+I am not a software engineer by training. I learned to build with Claude Code while shipping internal AI tools for operations. The open-source repos here are the agent workflow, routing and verification tools I built along the way.
 
 ## Open source
 
