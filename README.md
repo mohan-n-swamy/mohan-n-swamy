@@ -41,6 +41,10 @@ Every repository below is MIT-licensed, stripped of single-company assumptions, 
 - **[itam-public](https://github.com/mohan-n-swamy/itam-public)** — Hardware ITAM & SaaS license lifecycle platform built on `xxyy` integer state machines and append-only custody ledgers.
 - **[ai-analyst-public](https://github.com/mohan-n-swamy/ai-analyst-public)** — Warehouse AI Data Analyst with owner-signed effective-dated YAML metrics, `sqlglot` read-only SQL AST firewall, and SHA-256 query receipts.
 
+- **[supplyshift-public](https://github.com/mohan-n-swamy/supplyshift-public)** — Field Workforce Shift-Rostering, 15-Minute Slot Capacity, Donor-Hub Movement Suggester & Plan-vs-Actual Combined Demand Loss (CDL) Control Tower.
+- **[ops-control-tower-public](https://github.com/mohan-n-swamy/ops-control-tower-public)** — Multi-Site Processing Network Laney `sigma-Z` SPC Control Tower (Western Electric Rules 1/2/3/5) & C0-C4 Custody-Chain Tracer with append-only `1101-1108` SQLite case ledger.
+- **[ops-playbook-public](https://github.com/mohan-n-swamy/ops-playbook-public)** — Source-Verified Multi-Track Operations Playbook, EPUB3 & Amazon KDP 6x9 Book Compiler with word-for-word number provenance, banned-claim firewall, and PyMuPDF ink-overlap preflight gates.
+
 ## Books & Writing
 
 - *Same Starting Line: How a Non-Technical Operator Put AI to Work, and How You Can*

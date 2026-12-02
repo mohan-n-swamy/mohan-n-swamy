@@ -5,7 +5,7 @@
   "url": "https://mohan-n-swamy.github.io/",
   "llmsTxt": "https://mohan-n-swamy.github.io/llms.txt",
   "llmsFullTxt": "https://mohan-n-swamy.github.io/llms-full.txt",
-  "numberOfItems": 23,
+  "numberOfItems": 26,
   "itemListElement": [
     {
       "@type": "SoftwareSourceCode",
@@ -130,6 +130,30 @@
     {
       "@type": "SoftwareSourceCode",
       "position": 16,
+      "name": "supplyshift-public",
+      "codeRepository": "https://github.com/mohan-n-swamy/supplyshift-public",
+      "url": "https://mohan-n-swamy.github.io/repos/supplyshift-public/",
+      "description": "Field Workforce Shift-Rostering, Slot Capacity & Overbooking Loss Control Tower: 15-minute slot utilization, cross-hub movement suggester, household batching savings, and plan-vs-actual demand loss"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "position": 17,
+      "name": "ops-control-tower-public",
+      "codeRepository": "https://github.com/mohan-n-swamy/ops-control-tower-public",
+      "url": "https://mohan-n-swamy.github.io/repos/ops-control-tower-public/",
+      "description": "Multi-Site Physical Processing Network SPC Control Tower & Custody-Chain Tracer: Laney sigma-Z + Western Electric slowdown/stoppage detector, C0-C4 custody locator, and append-only 1101-1108 case store"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "position": 18,
+      "name": "ops-playbook-public",
+      "codeRepository": "https://github.com/mohan-n-swamy/ops-playbook-public",
+      "url": "https://mohan-n-swamy.github.io/repos/ops-playbook-public/",
+      "description": "Print-Ready Multi-Track Operations Playbook, EPUB3 & Amazon KDP 6x9 Book Compiler with Mechanical Preflight Gates: word-for-word source fact gate, conflict gate, ink-overlap detector, and bleed/gutter checker"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "position": 19,
       "name": "mcp-brain-router",
       "codeRepository": "https://github.com/mohan-n-swamy/mcp-brain-router",
       "url": "https://mohan-n-swamy.github.io/repos/mcp-brain-router/",
@@ -137,7 +161,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "position": 17,
+      "position": 20,
       "name": "rigor",
       "codeRepository": "https://github.com/mohan-n-swamy/rigor",
       "url": "https://mohan-n-swamy.github.io/repos/rigor/",
@@ -145,7 +169,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "position": 18,
+      "position": 21,
       "name": "turiya-companion-kit",
       "codeRepository": "https://github.com/mohan-n-swamy/turiya-companion-kit",
       "url": "https://mohan-n-swamy.github.io/repos/turiya-companion-kit/",
@@ -153,7 +177,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "position": 19,
+      "position": 22,
       "name": "coding-control-tower",
       "codeRepository": "https://github.com/mohan-n-swamy/coding-control-tower",
       "url": "https://mohan-n-swamy.github.io/repos/coding-control-tower/",
@@ -161,7 +185,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "position": 20,
+      "position": 23,
       "name": "claude-clean-context",
       "codeRepository": "https://github.com/mohan-n-swamy/claude-clean-context",
       "url": "https://mohan-n-swamy.github.io/repos/claude-clean-context/",
@@ -169,7 +193,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "position": 21,
+      "position": 24,
       "name": "tmux-llm-dashboard",
       "codeRepository": "https://github.com/mohan-n-swamy/tmux-llm-dashboard",
       "url": "https://mohan-n-swamy.github.io/repos/tmux-llm-dashboard/",
@@ -177,7 +201,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "position": 22,
+      "position": 25,
       "name": "promptlab",
       "codeRepository": "https://github.com/mohan-n-swamy/promptlab",
       "url": "https://mohan-n-swamy.github.io/repos/promptlab/",
@@ -185,7 +209,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "position": 23,
+      "position": 26,
       "name": "homebrew-tap",
       "codeRepository": "https://github.com/mohan-n-swamy/homebrew-tap",
       "url": "https://mohan-n-swamy.github.io/repos/homebrew-tap/",
